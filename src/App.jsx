@@ -419,7 +419,7 @@ export default function App() {
             <Mail size={20} /> Email Me
           </a>
 
-          <a href="https://www.linkedin.com/feed/"
+          <a href="https://www.linkedin.com/in/dharshanaa-rajah-665026391/"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-white/20 rounded-xl px-6 py-3 flex items-center gap-2 hover:border-indigo-400">

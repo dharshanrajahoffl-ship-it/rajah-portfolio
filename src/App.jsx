@@ -191,7 +191,7 @@ export default function App() {
             <p className="text-slate-400 mt-3">SRM Institute of Science and Technology</p>
             <p className="text-slate-400 mt-2">2022 – 2026</p>
             <p className="text-3xl font-bold text-indigo-400 mt-5">
-              8.66 / 10
+              8.60 / 10
             </p>
             <p className="text-slate-500">CGPA</p>
           </div>

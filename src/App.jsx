@@ -140,10 +140,12 @@ export default function App() {
             ))}
           </div>
 
-          <a href="#contact"
-            className="hidden md:block border border-indigo-500 rounded-lg px-5 py-2 text-sm hover:bg-indigo-600 transition">
-            Let's Talk
-          </a>
+          <a
+  href="mailto:dharshanrajahoffl@gmail.com?subject=Job%20Opportunity"
+  className="hidden md:block border border-indigo-500 rounded-lg px-5 py-2 text-sm hover:bg-indigo-600 transition"
+>
+  Hire Me
+</a>
 
           <button className="md:hidden"
             aria-label="Toggle navigation"

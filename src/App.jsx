@@ -1,5 +1,6 @@
 
 import { motion } from "framer-motion";
+import { Award } from "lucide-react";
 
 import {
   Mail,
@@ -25,17 +26,54 @@ export default function App() {
   const [menu, setMenu] = useState(false);
 
   const skills = [
-    { name: "C#", icon: Code2 },
-    { name: "SQL Server", icon: Database },
-    { name: "ASP.NET Core", icon: Code2 },
-    { name: "Python", icon: Code2 },
-    { name: "Object-Oriented Programming", icon: Code2 },
-    { name: "Machine Learning & NLP", icon: Brain },
-    { name: "HTML & CSS", icon: Code2 },
-    { name: "Git & GitHub", icon: Github },
+    { name: "Programming Languages", icon: Code2, items: ["C#", "Python", "SQL"] },
+    { name: "Web Development", icon: Code2, items: ["ASP.NET Core", "HTML", "CSS", "React (project experience)"] },
+    { name: "Databases", icon: Database, items: ["SQL Server", "SSMS", "MongoDB fundamentals"] },
+    { name: "AI & Data Science", icon: Brain, items: ["Machine Learning", "NLP", "Transformers", "Streamlit"] },
+    { name: "Computer Science Fundamentals", icon: GraduationCap, items: ["OOP", "Data Structures", "Algorithms"] },
+    { name: "Developer Tools & Deployment", icon: Github, items: ["Git", "GitHub", "Visual Studio", "VS Code", "Vercel", "Azure (Learning)"] },
+  ];
+
+  const certifications = [
+    {
+      title: "C# (Basics)",
+      issuer: "HackerRank",
+      date: "",
+      credential: "",
+      link: "",
+    },
+    {
+      title: "Divide and Conquer, Sorting and Searching, and Randomized Algorithms",
+      issuer: "Stanford University",
+      date: "May 2024",
+      credential: "A4ZHEHJKSVAL",
+      link: "https://www.coursera.org/verify/A4ZHEHJKSVAL",
+    },
+    {
+      title: "Object-Oriented Design",
+      issuer: "University of Alberta",
+      date: "April 2023",
+      credential: "X59X2JRH2XSY",
+      link: "https://www.coursera.org/verify/X59X2JRH2XSY",
+    },
+    {
+      title: "Programming for Everybody (Getting Started with Python)",
+      issuer: "University of Michigan",
+      date: "December 2025",
+      credential: "JWE8P72NJ5KB",
+      link: "https://www.coursera.org/verify/JWE8P72NJ5KB",
+    },
+    {
+      title: "Tools for Data Science",
+      issuer: "IBM",
+      date: "April 2025",
+      credential: "8Y4QV18P1JNX",
+      link: "https://www.coursera.org/verify/8Y4QV18P1JNX",
+    },
   ];
 
   const projects = [
+
     {
       number: "01",
       title: "Talent Nexus",
@@ -55,8 +93,14 @@ export default function App() {
       github: "",
     },
   ];
-
-  const links = ["Home", "About", "Skills", "Projects", "Contact"];
+   const links = [
+  "Home",
+  "About",
+  "Skills",
+  "Certifications",
+  "Projects",
+  "Contact"
+];
 
   return (
     <div className="min-h-screen bg-[#080b14] text-white">
@@ -205,22 +249,103 @@ export default function App() {
           Technologies I work with.
         </h2>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {skills.map(({ name, icon: Icon }) => (
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          {skills.map(({ name, icon: Icon, items }) => (
             <motion.div
               key={name}
               whileHover={{ y: -5 }}
               className="bg-white/5 border border-white/10 hover:border-indigo-500/60 rounded-2xl p-6 transition">
               <Icon className="text-indigo-400 mb-4" size={30} />
-              <h3 className="font-medium">{name}</h3>
+              <h3 className="font-medium mb-4">{name}</h3>
+              <div className="flex flex-wrap gap-2">
+                {items.map((item) => (
+                  <span key={item} className="bg-indigo-500/10 text-indigo-300 rounded-full px-3 py-1 text-xs">{item}</span>
+                ))}
+              </div>
             </motion.div>
           ))}
         </div>
       </section>
+      
+{/* Certifications */}
+<section
+  id="certifications"
+  className="max-w-6xl mx-auto px-6 py-24 scroll-mt-16"
+>
+  <p className="text-indigo-400 mb-3">
+    03 / CERTIFICATIONS
+  </p>
+
+  <h2 className="text-4xl font-bold mb-4">
+    Professional credentials.
+  </h2>
+
+  <p className="text-slate-400 mb-10">
+    Selected certifications demonstrating my technical
+    knowledge and commitment to continuous learning.
+  </p>
+
+  <div className="grid md:grid-cols-2 gap-6">
+    {certifications.map((cert) => (
+      <motion.div
+        key={cert.title}
+        whileHover={{ y: -5 }}
+        className="bg-white/5 border border-white/10
+        hover:border-indigo-500/60 rounded-2xl p-6
+        transition"
+      >
+        <div className="flex items-start gap-4">
+          <div className="bg-indigo-500/10 p-3 rounded-xl">
+            <Award
+              size={30}
+              className="text-indigo-400"
+            />
+          </div>
+
+          <div>
+            <h3 className="text-lg font-bold">
+              {cert.title}
+            </h3>
+
+            <p className="text-indigo-400 mt-2">
+              {cert.issuer}
+            </p>
+
+            {cert.date && (
+              <p className="text-slate-400 text-sm mt-2">
+                Issued: {cert.date}
+              </p>
+            )}
+
+            {cert.credential && (
+              <p className="text-slate-500 text-xs mt-2">
+                Credential ID: {cert.credential}
+              </p>
+            )}
+          </div>
+        </div>
+
+        {cert.link && (
+          <a
+            href={cert.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2
+            text-indigo-400 hover:text-indigo-300
+            mt-6 text-sm"
+          >
+            View Credential
+            <ArrowUpRight size={16} />
+          </a>
+        )}
+      </motion.div>
+    ))}
+  </div>
+</section>
 
       {/* Projects */}
       <section id="projects" className="max-w-6xl mx-auto px-6 py-24 scroll-mt-16">
-        <p className="text-indigo-400 mb-3">03 / MY WORK</p>
+        <p className="text-indigo-400 mb-3">04 / MY WORK</p>
         <h2 className="text-4xl font-bold mb-10">
           Featured projects.
         </h2>
@@ -272,7 +397,7 @@ export default function App() {
 
       {/* Contact */}
       <section id="contact" className="max-w-6xl mx-auto px-6 py-24 text-center scroll-mt-16">
-        <p className="text-indigo-400 mb-3">04 / CONTACT</p>
+        <p className="text-indigo-400 mb-3">05 / CONTACT</p>
 
         <h2 className="text-4xl md:text-6xl font-bold">
           Let's build something

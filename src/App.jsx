@@ -99,6 +99,7 @@ export default function App() {
   "Skills",
   "Certifications",
   "Projects",
+  "Research",
   "Contact"
 ];
 
@@ -395,9 +396,27 @@ export default function App() {
         </div>
       </section>
 
+      {/* Research */}
+      <section id="research" className="max-w-6xl mx-auto px-6 py-24 scroll-mt-16">
+        <p className="text-indigo-400 mb-3">05 / RESEARCH</p>
+        <h2 className="text-4xl font-bold mb-10">Research &amp; Publications.</h2>
+        <motion.article whileHover={{ y: -5 }} className="bg-white/5 border border-white/10 hover:border-indigo-500/60 rounded-2xl p-8 transition">
+          <GraduationCap size={36} className="text-indigo-400 mb-5" />
+          <h3 className="text-2xl font-bold">Cognitive Drift-Aware Multilingual Fake News Detection Using Reasoning-Based Semantic Alignment</h3>
+          <p className="text-slate-400 mt-4">Swethan Gupta, <strong className="text-white">Dharshanaa Rajah</strong>, Mani Aadithyaa, Niveditha S.</p>
+          <p className="text-indigo-400 mt-3">SRM Institute of Science and Technology · 2025</p>
+          <p className="text-slate-400 mt-5 leading-relaxed">Introduces the Cognitive Drift Index (CDI), a composite metric measuring reasoning divergence across six linguistic axes. The research reports a 4–6% F1 improvement over baselines on the LIAR-PLUS multilingual benchmark.</p>
+          <div className="flex flex-wrap gap-2 mt-6">
+            {["NLP", "XLM-RoBERTa", "Fake News", "CDI", "Multilingual", "LLM"].map((tag) => (
+              <span key={tag} className="bg-indigo-500/10 text-indigo-300 rounded-full px-3 py-1 text-xs">{tag}</span>
+            ))}
+          </div>
+        </motion.article>
+      </section>
+
       {/* Contact */}
       <section id="contact" className="max-w-6xl mx-auto px-6 py-24 text-center scroll-mt-16">
-        <p className="text-indigo-400 mb-3">05 / CONTACT</p>
+        <p className="text-indigo-400 mb-3">06 / CONTACT</p>
 
         <h2 className="text-4xl md:text-6xl font-bold">
           Let's build something
@@ -419,7 +438,7 @@ export default function App() {
             <Mail size={20} /> Email Me
           </a>
 
-          <a href="https://www.linkedin.com/in/dharshanaa-rajah-665026391/"
+          <a href="https://www.linkedin.com/feed/"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-white/20 rounded-xl px-6 py-3 flex items-center gap-2 hover:border-indigo-400">

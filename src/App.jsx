@@ -421,7 +421,7 @@ export default function App() {
           <GraduationCap size={36} className="text-indigo-400 mb-5" />
           <h3 className="text-2xl font-bold">Cognitive Drift-Aware Multilingual Fake News Detection Using Reasoning-Based Semantic Alignment</h3>
           <p className="text-slate-400 mt-4">Swethan Gupta, <strong className="text-white">Dharshanaa Rajah</strong>, Mani Aadithyaa, Niveditha S.</p>
-          <p className="text-indigo-400 mt-3">SRM Institute of Science and Technology · 2025</p>
+          <p className="text-indigo-400 mt-3">SRM Institute of Science and Technology · 2026</p>
           <p className="text-slate-400 mt-5 leading-relaxed">Introduces the Cognitive Drift Index (CDI), a composite metric measuring reasoning divergence across six linguistic axes. The research reports a 4–6% F1 improvement over baselines on the LIAR-PLUS multilingual benchmark.</p>
           <div className="flex flex-wrap gap-2 mt-6">
             {["NLP", "XLM-RoBERTa", "Fake News", "CDI", "Multilingual", "LLM"].map((tag) => (

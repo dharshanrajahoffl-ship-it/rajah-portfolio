@@ -73,9 +73,26 @@ export default function App() {
   ];
 
   const projects = [
-
     {
       number: "01",
+      title: "Organization Management Service",
+      category: "Backend Development",
+      description: "A multi-tenant backend service supporting organization management, dynamic MongoDB collections, administrator authentication, bcrypt password hashing and JWT-based authorization.",
+      tech: ["Python", "FastAPI", "MongoDB", "JWT", "Docker", "REST API"],
+      github: "https://github.com/dharshanrajahoffl-ship-it/Organization-management-service",
+    },
+    {
+      number: "02",
+      title: "Agent Workflow Engine",
+      category: "Workflow Orchestration",
+      description: "A modular, graph-based workflow engine supporting multi-step task execution, shared state management, asynchronous processing, pluggable tools and workflow status tracking.",
+      tech: ["Python", "FastAPI", "Async Programming", "Graph Execution", "REST API"],
+      github: "https://github.com/dharshanrajahoffl-ship-it/Agent-workflow-engine",
+    },
+
+
+    {
+      number: "03",
       title: "Talent Nexus",
       category: "Full Stack Development",
       description:
@@ -84,7 +101,7 @@ export default function App() {
       github: "",
     },
     {
-      number: "02",
+      number: "04",
       title: "CognitiveShield PRO",
       category: "Artificial Intelligence",
       description:
